@@ -1,0 +1,16 @@
+# Secrets
+.env
+google_api_credentials.json
+*.json
+!package.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
